@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\Laba_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\Laba_1.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\Laba_1.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\Laba_1.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\bin\Debug\net9.0\Laba_1.exe
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\bin\Debug\net9.0\Laba_1.deps.json
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\bin\Debug\net9.0\Laba_1.runtimeconfig.json
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\bin\Debug\net9.0\Laba_1.dll
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\bin\Debug\net9.0\Laba_1.pdb
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\Laba_1.dll
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\refint\Laba_1.dll
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\Laba_1.pdb
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\Laba_1.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Code\Laba_1\Laba_1\obj\Debug\net9.0\ref\Laba_1.dll
